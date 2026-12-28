@@ -1,0 +1,21 @@
+{
+  "name": "dernier-souffle",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dernier Souffle - jeu de sniper narratif pour Android, sans publicite",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node tools/test.mjs",
+    "apk": "npm run build && bash android/build-apk.sh"
+  },
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^6.0.1",
+    "@fontsource/cinzel": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "meshoptimizer": "^1.3.0"
+  }
+}
